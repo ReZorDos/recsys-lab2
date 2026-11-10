@@ -1,3 +1,7 @@
-pandas
-numpy
-scikit-learn
+keras==3.15.1
+numpy==1.26.4; python_version < "3.13"
+numpy==2.2.6; python_version >= "3.13"
+pandas==2.2.3
+tensorflow==2.16.2; python_version < "3.13"
+tensorflow==2.20.0; python_version >= "3.13"
+tensorflow-recommenders==0.7.3
